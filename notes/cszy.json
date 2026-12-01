@@ -135,17 +135,6 @@
             "changeable": 1
         },
         {
-            "key": "海绵",
-            "name": "海绵(SP)",
-            "type": 3,
-            "api": "csp_HmysGuard",
-            "timeout": 10,
-            "playerType": "2",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1
-        },
-        {
             "key": "花生",
             "name": "花生(SP)",
             "type": 3,
@@ -302,49 +291,6 @@
             "ext": "rfOIzPkSUkANv6AT2prC8en3+TzG2cP71W1kbJDrDgNdZwQD8jNxqrVuJPhQwYV6r3eRdMBGm3Qm6TgyXL44DdqduuDVAiOiQ4rShL75AiGhjhdkfX0cfW4nQlrigyTO2guQc8fairE4UX8dE1E7z1aaDeUrUD3yPmfmnM2QqRDlDcyXsmjs3FKfz63vVRR3TghAfJNIK+g="
         },
         {
-            "key": "视界",
-            "name": "视界(SP)",
-            "type": 3,
-            "api": "csp_App99Guard",
-            "timeout": 10,
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "rfOX1voDIQhH8epBwtCFsuby/mmdmIu8kGlnJc+7VkMRLQ1K+jMy+KN1MKQe0MZ6tmGSO5oFzD8/vWwiSqEpFczDqLrdGT3iH6fZmryrFzKijwYkJUMctdztE0O4CsgYZdBu8XhZSwuhSqqllQz4AZMa1l0sT+1NrbhNIxHkrY0upiYSTLNqEaledgZikMCviOXWr3cPBP4COOeoGUyJSJrrybmUppnWGeDAOHhHOVUSXjwSb+QQvcJIT2lmrf1Bk68myGs7qOqc19tD/rnzf2WOb2MzJZqtURBmUFgaW6ea2dL8OPSpSeVAvaGCAnqwuUNGE9hHpK8jfOs0bLJRdkFLnijAn5Q+ofVM5hgGb8c="
-        },
-        {
-            "key": "剧圈",
-            "name": "剧圈(SP)",
-            "type": 3,
-            "api": "csp_AppSxGuard",
-            "timeout": 10,
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "rfOX1voDIQhH8epBwpmIsuSluiuZl4+/lm1iJsy3HwNWMxpf9CY77fshI+kByoxy7DyPatUZ1jk0ty1p"
-        },
-        {
-            "key": "HG",
-            "name": "HG影视(SP)",
-            "type": 3,
-            "api": "csp_AppSxGuard",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "rfOX1voDIQhH8epBwpmIsuStuSyZxtH332ksdImjS1xHcE9fpWVy8fNjc+8DhNI67j3SJZRGjnM="
-        },
-        {
-            "key": "播客",
-            "name": "播客(SP)",
-            "type": 3,
-            "api": "csp_AppSxGuard",
-            "timeout": 15,
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": "rfOX1voDIQhH8epBwpmIsuS1pGyZxdH63T1kep6jS1xHcE9fpWUnrqJhf/sMidJ9qDXccstMjiJz925iVqZ9QpyF"
-        },
-        {
             "key": "蓝鹰",
             "name": "蓝鹰(SP)",
             "type": 3,
@@ -401,14 +347,6 @@
             "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
         },
         {
-            "key": "王子",
-            "name": "王子(SP)",
-            "type": 3,
-            "api": "csp_AppGet",
-            "ext": "https://app.95112475.xyz|5a9w6x58dsq6z3a6",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
-        },
-        {
             "key": "玲珑",
             "name": "玲珑(SP)",
             "type": 3,
@@ -421,7 +359,15 @@
             "name": "火锅(SP)",
             "type": 3,
             "api": "csp_AppGet",
-            "ext": "https://ios.hgyx.vip|062dec75d039980e",
+            "ext": "https://ios.hgyx.vip|062dec75d039980e|Dart/3.5 (dart:io)",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
+        },
+        {
+            "key": "博客",
+            "name": "博客(SP)",
+            "type": 3,
+            "api": "csp_AppGet",
+            "ext": "https://qj3.ggtvb.cc|eecbio48dsq13kkk|122",
             "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/PandaQ261128.png;md5;26460a180c6115340bb009cbbe69ac3d"
         },
         {
@@ -493,7 +439,7 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": "AppV7Fz",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "AppV7_Zjdr",
@@ -504,7 +450,7 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": "AppV7Zjdr",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "AppV7_Dsx",
@@ -514,7 +460,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "帧享",
@@ -525,7 +471,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "mtq",
@@ -538,7 +484,7 @@
             "ext": {
                 "hide_unplayable": false
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "mino",
@@ -552,26 +498,7 @@
                 "rotate_device": 1,
                 "auto_fallback": 1
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
-        },
-        {
-            "key": "tvb_yunbo",
-            "name": "云播(SP)",
-            "type": 3,
-            "api": "csp_HiApp",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "api_base": "http://app.tuxianimg.com/api/vod/",
-                "aes_key": "MickwrKuMickwrKu",
-                "aes_iv": "MickwrKuMickwrKu",
-                "platform": "android",
-                "referer": "http://app.tuxianimg.com/",
-                "danmu": true,
-                "danmu_api": "https://dm.211.li/nonay"
-            },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "热热",
@@ -583,7 +510,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "symx",
@@ -595,7 +522,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_KanJuMe",
@@ -606,17 +533,27 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
         },
         {
-            "key": "dyx",
-            "name": "影侠(SP)",
+            "key": "麻花",
+            "name": "麻花(SP)",
             "type": 3,
-            "api": "csp_DianYingXia",
+            "api": "csp_Mahua",
             "searchable": 1,
             "quickSearch": 1,
-            "filterable": 0,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "filterable": 1,
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
+        },
+        {
+            "key": "YunYun",
+            "name": "云韵(SP)",
+            "type": 3,
+            "api": "csp_YunYun",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "dongpian",
@@ -626,7 +563,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "咕噜",
@@ -637,7 +574,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "ShanJu",
@@ -648,7 +585,7 @@
             "quickSearch": 1,
             "filterable": 0,
             "timeout": 15,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Wwys",
@@ -656,14 +593,14 @@
             "type": 3,
             "api": "csp_Wwys",
             "ext": "https://vip.wwgz.cn:5200",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "八戒",
             "name": "八戒(SP)",
             "type": 3,
             "api": "csp_Tounimabi",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "多多",
@@ -680,7 +617,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "枫叶",
@@ -688,21 +625,21 @@
             "type": 3,
             "api": "csp_FengYe",
             "ext": "https://www.vip1949.com/",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_SaoHuo",
             "name": "火火(SP)",
             "type": 3,
             "api": "csp_SaoHuo",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_APPTe",
             "name": "天鹅(SP)",
             "type": 3,
             "api": "csp_AppTe",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "瓜子2",
@@ -713,14 +650,14 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_Duboku",
             "name": "独播(SP)",
             "type": 3,
             "api": "csp_Duboku",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "南瓜视频APP",
@@ -746,7 +683,7 @@
                 "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsfgFYt5LTHeDslGbyQb836pa/f9FaJa20ZvU3rq2TaT4QxbhzMz0QlXhxyJA78VEooiFzNsOKJDFZAvAYGHid1BvTkqEmwaUD38WN/gOXWPevX20X13kbKlKctbTzqB6CsKLdxYyjB4awtF6o66cVFwLAjPmeePSxiSIoMKaO8jZakhHlPMhIgztAgd09eX+bSM6pve35k9CV5X2GSey7Dtth4DQz/NZVc8HGb79uhyrwH1h6IV3BKgOoqcpsHUcggoV1bJ3IIT0+WUMM8S9Yo2dh9T2EXc+gmIH0UAIxwKxmO1jTNzTDR7BvOCMnJQs5DIUx409BPdLdg4zg0SbmQIDAQAB",
                 "privateKey": "MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCN9LrnN2+FFW9oTw5ySIQxClbNZyPQyXyueQmsJw9PELWamIvyrVDhsi2862Da83nXRwjzcBsuT3fSq4BETKfRpsOrI3xprN6HyB+aALoYJbdMt5p3liUeyaw9WNxGZ2VhJ+st6ThGNikKRinFgPkOKaocZgefK7MuKI/EJKrj/FFB1WUE1I1/TT5bkIFMmjc8dszKyqxNdDaRgNTNP1Xou0s/tRCgKpmc503wf2h46F94YK6tpbHvYKouCCKps5ieUu+eWsXZmLRfiM0iZQcD0K5wcbrMvWcS/KmElkWPsCOwErpd/EDgeIbVKtsoHPewG8fOta75iCcb8/J56VbZAgMBAAECggEBAI2+8WIvWIvq+3OMfUBgaJ8PU92GP50blAQjmCTuW7r3VF8qM5P+u+ShpkoePnhi5iawJ5/tMTbs4xjZZxrL8EbH3lnk9TYQB6RNkECWuTujbYSNURBYPHihp/sZ39ntJK3+zjbpyedR7Wj05oDwZ8BcmiABQVsOp7xPhD623m0G3wSYtv1bIeCc+vP8pc1kauCPXl5ZyNCUN6XZKH1mvRkGd+VP9hCYr5LOsPVvn3JM8yF5HUJbxltzZVU/m9WcN9D3lcJ9pqpKBd99G1l5zsN+U23+4VvwX8Qhj4ZkNlMCaNndj+6PvhPGMp4+cCpt94I3xh/OqjdrUAd6jnZpioECgYEA709jQ+yFCobRPKzT/PT6KsqVIJJn0FTMXVc1VP5Sn3t5NTQ+iLzOxQRcO1aTNFVgNKhIgsVnVlGh+1Oa2Zor3vXr1eQBjHCZ2zOH+2QdZbRk4GXoOsZ0d203H189SBCTVj20Zd8mL5csBvihIsMjKZ6R62k/mEyOLD+IVuh+axMCgYEAl9sxrVbU1bvGYgHkGWV7BkqYsezOXR65F3eRq8jbNV0YdYN7rnFCStllIJsMCzJBSs2rBD3lcY6/Tk2ThlFIVHVEhgjjRAUIrLHQBJrFKCSusDMGX39Ekk5DZa+5JNak5J7Ikon6klYtDa1G8PFQTJDKTDfQLm/NgryVFS4Np+MCgYEAljLAfcg8NEAroSZkIvbq8OKXOItLRxGB9u+eVIsO9nP7vi3dNdsy96rl7IRI/ea77DDW2eTmF+JChUiS/xJpiJXXADcL1cZyeobcSScr4EKZsdGkMQeP38kXeMRA5TMqFk3CJNIq2GHMS0/Pas8JCb0xnow/UupxrUnu24UumysCgYBKjYuLDVk6gZC45zLEISVQBmmG2LrLztySH9q9msO8JDNw5hdfoi0osChM5LH6ATc68VQnpfeyU6GqYL2vsNIw3M3CfDSPXWVP25BD4nQu7CtzR+m2ErZomdHO54GfC14y+51/DAyfsX02/L4aZm7E2ETpPHGRisQ7jjgnCNAdfwKBgQDSVzfLvsDi2UqbTjyEIeVYPfgm3Owo0fh79rKvinAainQHabVkAezx+RwiJdWeor/08WiyDjFZC86hJOH8gSMLZ2yJw6EVgHqLTvJ+nkYbk0LzvS2gS2h9lDnqOkkKGZBc5l8k/ScCytcDz3WUFEC2TV2CXDj89H14699s1SjpSw=="
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "荐片2",
@@ -758,7 +695,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "天堂",
@@ -780,7 +717,7 @@
                 "version": "3.0.0.7",
                 "decrypt": "0"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "橘汁",
@@ -802,7 +739,7 @@
                 "version": "3.0.7.0",
                 "decrypt": "1"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "华谊",
@@ -824,7 +761,7 @@
                 "version": "6.0.0.1",
                 "decrypt": "1"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "苹果",
@@ -848,7 +785,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "剧圈99",
@@ -867,7 +804,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "半日99",
@@ -885,7 +822,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "双星99",
@@ -902,35 +839,35 @@
                 "buildNumber": "2001",
                 "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "特狗",
             "name": "特狗(SP)",
             "type": 3,
             "api": "csp_Tegou",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "追剧迷",
             "name": "追剧迷(SP)",
             "type": 3,
             "api": "csp_Zjm",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "看剧",
             "name": "看剧(SP)",
             "type": 3,
             "api": "csp_Kanju",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
-            "key": "麻花",
-            "name": "麻花(SP)",
+            "key": "韩剧TV",
+            "name": "韩剧TV(SP)",
             "type": 3,
-            "api": "csp_Mahua",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "api": "csp_HanJuTV",
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "xifan",
@@ -944,7 +881,7 @@
                 "email": "",
                 "password": ""
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "共和国",
@@ -954,7 +891,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "Ciyuancheng",
@@ -970,14 +907,14 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "打驴",
             "name": "DALV动漫(SP)",
             "type": 3,
             "api": "csp_Dalv",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "GiriGiri",
@@ -987,7 +924,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "山友",
@@ -997,7 +934,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "河豚漫剧",
@@ -1008,7 +945,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "红果短剧",
@@ -1022,7 +959,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "咖啡老剧",
@@ -1035,7 +972,7 @@
             "ext": {
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_QM",
@@ -1057,7 +994,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "直播",
@@ -1077,7 +1014,7 @@
             "ext": {
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "88看球",
@@ -1098,7 +1035,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "csp_GuaziTY",
@@ -1119,7 +1056,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "tingshijie",
@@ -1129,7 +1066,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 0,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "六月有声",
@@ -1138,7 +1075,7 @@
             "api": "csp_TingBook",
             "quickSearch": 0,
             "ext": "https://app.365ting.com",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "qishui",
@@ -1157,7 +1094,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "酷酷",
@@ -1176,7 +1113,7 @@
                 "danmu": true,
                 "danmu_api": "https://dm.211.li/nonay"
             },
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "酷狗",
@@ -1185,7 +1122,7 @@
             "api": "csp_Kugou",
             "searchable": 0,
             "quickSearch": 0,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "游戏",
@@ -1194,7 +1131,7 @@
             "api": "csp_YXZB",
             "searchable": 0,
             "quickSearch": 0,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "糖豆",
@@ -1203,7 +1140,7 @@
             "api": "csp_AppTd",
             "searchable": 0,
             "quickSearch": 0,
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261127.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261201.jpg;md5;9377c1f0bde381749bbfcad88e16c1df"
         },
         {
             "key": "TVB云播",
