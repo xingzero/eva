@@ -219,7 +219,7 @@ def _img_pic(tag):
     """从 img 标签取图片地址: data-src 优先, src 兜底"""
     if not tag:
         return ""
-    m = re.search(r'data-src="([^"]*)"', tag, re.I)
+    m = re.search(r'img src="([^"]*)"', tag, re.I)
     if not m or not m.group(1):
         m = re.search(r'src="([^"]*)"', tag, re.I)
     return m.group(1) if m else ""

@@ -1,5 +1,5 @@
 {
-    "spider": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/f261206.jpg;md5;a9d8ba6bf7504911dd5f7ad01f4efad8",
+    "spider": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/f261207.jpg;md5;95f26899d1e3329c032aff66d595eed2",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
@@ -1801,28 +1801,10 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/99影视TV.py"
         },
         {
-            "key": "maple",
-            "name": "maple(py)",
-            "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/maple.py"
-        },
-        {
             "key": "茶杯虎",
             "name": "茶杯虎(py)",
             "type": 3,
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/茶杯虎影视.py"
-        },
-        {
-            "key": "果果短剧2",
-            "name": "果果短剧2(py)",
-            "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/果果短剧2.py"
-        },
-        {
-            "key": "好片严选",
-            "name": "好片严选(py)",
-            "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/好片严选.py"
         },
         {
             "key": "番茄酱",
@@ -1861,12 +1843,6 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/快乐影院.py"
         },
         {
-            "key": "晴天",
-            "name": "晴天(py)",
-            "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/晴天影视.py"
-        },
-        {
             "key": "全能",
             "name": "全能(py)",
             "type": 3,
@@ -1876,7 +1852,7 @@
             "key": "小橙子",
             "name": "小橙子(py)",
             "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/小橙子影视2.py"
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/小橙子影视3.py"
         },
         {
             "key": "视界",
@@ -1885,10 +1861,10 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/视界影视.py"
         },
         {
-            "key": "森林",
-            "name": "森林(py)",
+            "key": "蛙视界",
+            "name": "蛙视界(py)",
             "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/森林影院.py"
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/蛙视界.py"
         },
         {
             "key": "Auete",
@@ -1901,6 +1877,18 @@
             "name": "毒舌(py)",
             "type": 3,
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/毒舌影视.py"
+        },
+        {
+            "key": "dytt",
+            "name": "电影天堂(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/电影天堂.py"
+        },
+        {
+            "key": "扁豆",
+            "name": "扁豆(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/扁豆影院.py"
         },
         {
             "key": "1234影视",
@@ -2245,6 +2233,12 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/剧迷3.py"
         },
         {
+            "key": "剧迷3(py)",
+            "name": "剧迷3(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/Gimy剧迷.py"
+        },
+        {
             "key": "csp_py_荐片",
             "name": "荐片(py)",
             "type": 3,
@@ -2447,6 +2441,12 @@
             "name": "果果短剧(py)",
             "type": 3,
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/果果短剧.py"
+        },
+        {
+            "key": "果果短剧2",
+            "name": "果果短剧2(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/果果短剧2.py"
         },
         {
             "key": "芭蕉",
@@ -2941,10 +2941,10 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/freeokok.py"
         },
         {
-            "key": "freeokok2",
-            "name": "freeokok2(py)",
+            "key": "FreeOK",
+            "name": "FreeOK(py)",
             "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/freeokok2.py"
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/FreeOK2.py"
         },
         {
             "key": "豆花",

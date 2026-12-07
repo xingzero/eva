@@ -19,14 +19,14 @@ from base.spider import Spider as BaseSpider
 
 class Spider(BaseSpider):
     name = "FreeOKOK全链直播放"
-    host = "https://freeokok.com"
+    host = "https://www.freeokgw.com"
     backend_parse = False
     category_mode = False
     categoryMode = False
 
     PLAY_PREFIX = "freeokok-play:"
     ERROR_PREFIX = "freeokok-error:"
-    DEFAULT_PIC = "https://freeokok.com/static/images/logo.jpg"
+    DEFAULT_PIC = "https://www.freeokgw.com/static/images/logo.jpg"
 
     CATEGORY_SPECS = (
         ("lianxuju", "电视剧"),
@@ -129,7 +129,7 @@ class Spider(BaseSpider):
             "AppleWebKit/537.36 (KHTML, like Gecko) "
             "Chrome/131.0.0.0 Safari/537.36"
         )
-        self._hosts = ["https://freeokok.com", "https://www.freeokok.com"]
+        self._hosts = ["https://www.freeokgw.com", "https://www.freeokok.com"]
         self._active_host = self._hosts[0]
         self._session = None
         self._cache = {}

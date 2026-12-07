@@ -118,7 +118,7 @@ class Spider:
         self.api = 'https://b4e2ef27af2dec0e.lmm35.com'
         self.api_bak = 'https://b4e2ef27af2dec0e.ho9.cc'
         self.resolver = 'https://yun.92cj.com'
-        self.web = 'https://www.lmm85.com'
+        self.web = 'https://www.lmm21.com'
         self.ua = ('Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 '
                    '(KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36')
         self.limit = 30
