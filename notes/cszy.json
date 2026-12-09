@@ -1,5 +1,5 @@
 {
-    "spider": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/f261207.jpg;md5;95f26899d1e3329c032aff66d595eed2",
+    "spider": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/f261209.jpg;md5;847e8bd93214a132475af1099e4cac05",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
@@ -881,6 +881,13 @@
                 "buildNumber": "2001",
                 "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
             },
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261207.png;md5;4b74171cfb485cc25e9b6678faece968"
+        },
+        {
+            "key": "高清",
+            "name": "高清(SP)",
+            "type": 3,
+            "api": "csp_HqVod",
             "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261207.png;md5;4b74171cfb485cc25e9b6678faece968"
         },
         {
@@ -1795,6 +1802,84 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/leilingzero/engd66_PyramidStore/main/plugin/app/壹影视.py"
         },
         {
+            "key": "66影视",
+            "name": "66影视(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/66影视.py"
+        },
+        {
+            "key": "OK看剧",
+            "name": "OK看剧(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/OK看剧网.py"
+        },
+        {
+            "key": "不卡",
+            "name": "不卡(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/不卡影视.py"
+        },
+        {
+            "key": "风驰",
+            "name": "风驰(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/风驰影院.py"
+        },
+        {
+            "key": "风月",
+            "name": "风月(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/风月影院.py"
+        },
+        {
+            "key": "米动漫",
+            "name": "米动漫(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/米动漫.py"
+        },
+        {
+            "key": "飘花",
+            "name": "飘花(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/飘花播播.py"
+        },
+        {
+            "key": "剧踪",
+            "name": "剧踪(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/剧踪影院.py"
+        },
+        {
+            "key": "水牛",
+            "name": "水牛(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/水牛影院.py"
+        },
+        {
+            "key": "蜗牛",
+            "name": "蜗牛(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/蜗牛影院.py"
+        },
+        {
+            "key": "小小",
+            "name": "小小(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/小小影视.py"
+        },
+        {
+            "key": "追影猫",
+            "name": "追影猫(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/追影猫.py"
+        },
+        {
+            "key": "看剧AIxcz",
+            "name": "看剧AIxcz(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/看剧AIxcz.py"
+        },
+        {
             "key": "99影视",
             "name": "99影视(py)",
             "type": 3,
@@ -2641,6 +2726,12 @@
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/首映网.py"
         },
         {
+            "key": "首映网2",
+            "name": "首映网2(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/首映网2.py"
+        },
+        {
             "key": "映刻",
             "name": "映刻(py)",
             "type": 3,
@@ -2993,6 +3084,12 @@
             "name": "多瑙(py)",
             "type": 3,
             "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/多瑙影院.py"
+        },
+        {
+            "key": "多瑙2",
+            "name": "多瑙2(py)",
+            "type": 3,
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/多瑙影院2.py"
         },
         {
             "key": "柯南",
