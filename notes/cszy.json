@@ -970,7 +970,7 @@
             "name": "DALV动漫(SP)",
             "type": 3,
             "api": "csp_Dalv",
-            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261207.png;md5;4b74171cfb485cc25e9b6678faece968"
+            "jar": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/jar/261206.png;md5;1f8fd0bc12f3ee5737310113da823d8d"
         },
         {
             "key": "GiriGiri",
@@ -1841,7 +1841,7 @@
             "key": "蜗牛",
             "name": "蜗牛(py)",
             "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/蜗牛影院.py"
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/蜗牛影院2.py"
         },
         {
             "key": "小小",
@@ -1859,7 +1859,7 @@
             "key": "可视",
             "name": "可视(py)",
             "type": 3,
-            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/可视影院.py"
+            "api": "https://fastgit.cc/https://raw.githubusercontent.com/xingzero/eva/main/notes/py/可视影院2.py"
         },
         {
             "key": "看剧AIxcz",
@@ -4663,7 +4663,7 @@
             "api": "http://192.129.140.23:5757/api/泥视频?pwd=dzyyds"
         },
         {
-            "key": "可视",
+            "key": "可视2",
             "name": "可视(T4)",
             "type": 4,
             "api": "http://192.129.140.23:5757/api/可视影院?pwd=dzyyds"
@@ -5968,9 +5968,29 @@
             "url": "https://iptv.445569.xyz/live.m3u"
         },
         {
+            "name": "华视界",
+            "type": 0,
+            "url": "https://fastgit.cc/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u"
+        },
+        {
+            "name": "华视界2",
+            "type": 0,
+            "url": "http://62.210.89.250:24696/?list=txt"
+        },
+        {
+            "name": "龙峰iptv",
+            "type": 0,
+            "url": "http://110.40.170.5:8890/tg/live/c8f7.txt"
+        },
+        {
             "name": "jincg99",
             "type": 0,
             "url": "https://fastgit.cc/https://raw.githubusercontent.com/jincg99/tvbox/main/live.txt"
+        },
+        {
+            "name": "epgpw",
+            "type": 0,
+            "url": "https://epg.pw/test_channels.m3u"
         },
         {
             "name": "305362",
@@ -5983,14 +6003,19 @@
             "url": "http://gc.gt.tc/c/HKTV.txt"
         },
         {
+            "name": "HKTV1",
+            "type": 0,
+            "url": "http://12306.rf.gd/users/HKTV.txt"
+        },
+        {
             "name": "HKTV2",
             "type": 0,
-            "url": "http://ok.zoho.to//i/?T=HKTV"
+            "url": "http://12306.rf.gd/users/HKTV2.txt"
         },
         {
             "name": "HKTV3",
             "type": 0,
-            "url": "http://bak.dou.ddns-ip.net/user/HKTV.php?key=HKTV6936"
+            "url": "http://12306.rf.gd/users/HKTV3.txt"
         },
         {
             "name": "HKTV4",
@@ -5998,44 +6023,9 @@
             "url": "http://12306.rf.gd/users/XXXX.txt"
         },
         {
-            "name": "HKTV5",
-            "type": 0,
-            "url": "http://12306.rf.gd/users/HKTV.txt"
-        },
-        {
-            "name": "HKTV6",
-            "type": 0,
-            "url": "http://12306.rf.gd/users/HKTV2.txt"
-        },
-        {
-            "name": "iptasd",
-            "type": 0,
-            "url": "http://203.135.100.107:7681/iptasd.txt"
-        },
-        {
             "name": "HKTW",
             "type": 0,
             "url": "http://gc.gt.tc/c/HKTW.txt"
-        },
-        {
-            "name": "港澳台",
-            "type": 0,
-            "url": "https://cloud.7so.top/f/vl8NcA/gatw0401.txt"
-        },
-        {
-            "name": "粤闽",
-            "type": 0,
-            "url": "https://chuxinya.top/f/1r2Wuq/dszb.txt"
-        },
-        {
-            "name": "哈TV",
-            "type": 0,
-            "url": "https://live.445569.xyz/live.m3u"
-        },
-        {
-            "name": "酷捞",
-            "type": 0,
-            "url": "https://tv.tmxk.kdns.fr/ex64181y"
         },
         {
             "name": "夏夏",
@@ -6063,24 +6053,19 @@
             "url": "https://18916.kstore.space/huanyushhijie.txt"
         },
         {
-            "name": "Gather",
-            "type": 0,
-            "url": "https://tv.tmxk.kdns.fr/yplrnuc7"
-        },
-        {
             "name": "mykuso",
             "type": 0,
             "url": "https://fastgit.cc/https://raw.githubusercontent.com/mykuso/TV/main/A.txt"
         },
         {
+            "name": "woshishiq1",
+            "type": 0,
+            "url": "https://fastgit.cc/https://raw.githubusercontent.com/woshishiq1/hipy-drpy2/main/tvbox/lib/iptv.txt"
+        },
+        {
             "name": "zaka",
             "type": 0,
             "url": "https://iptv-hub-q7m2.web.zaka.live/playlist.m3u"
-        },
-        {
-            "name": "全网",
-            "type": 0,
-            "url": "http://114.66.29.121:8888/down/EjMztmvzlVmy.txt"
         },
         {
             "name": "港澳直播",
